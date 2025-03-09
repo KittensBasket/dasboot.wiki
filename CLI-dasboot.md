@@ -3,6 +3,22 @@ Version
 ``` bash
  dasboot --version 
 ```
+
+<details>
+  <summary>Examples</summary>
+
+Docker:
+``` bash
+ docker --version 
+```
+
+Podman:
+``` bash
+ podman --version 
+```
+
+</details>
+
 Help
 ``` bash
 dasboot --help
