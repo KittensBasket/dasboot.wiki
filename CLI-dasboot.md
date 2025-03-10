@@ -1,67 +1,261 @@
-# System commands
-Version
+# Системные команды
+
+
+## Узнать версию dasboot
 ``` bash
  dasboot --version 
 ```
-
 <details>
-  <summary>Examples</summary>
-
+  <summary>Примеры команды в Docker и Podman</summary>
 Docker:
 ``` bash
  docker --version 
 ```
-
 Podman:
 ``` bash
  podman --version 
 ```
-
 </details>
 
-Help
+
+## Help по dasboot
 ``` bash
-dasboot --help
+ dasboot --help
 ```
-Help command
+<details>
+  <summary>Примеры команды в Docker и Podman</summary>
+Docker:
+``` bash
+ docker --help 
+```
+Podman:
+``` bash
+ podman --help
+```
+</details>
+
+
+## Help по команде
 ``` bash
 dasboot <command> --help
 ```
-
-# Сommands for containers
-Сreating and running a container
-```bash
-dasboot run [OPTIONS]
+<details>
+  <summary>Примеры команды в Docker и Podman</summary>
+Docker:
+``` bash
+ docker <command> --help
 ```
-Create new image
+Podman:
+``` bash
+ podman <command> --help
+```
+</details>
+
+
+
+***
+# Работа с контейнером
+## Создать и запустить контейнер
+```bash
+dasboot run
+```
+### Описание
+<details>
+  <summary>Примеры команды в Docker и Podman</summary>
+Docker:
+``` bash
+ docker run [OPTIONS] <image-name>
+```
+Podman:
+``` bash
+ podman run [OPTIONS] <image_name>
+```
+</details>
+
+
+
+## Создать контейнер по DasbootFile
 ```bash
 dasboot build <name_image> <path-to-DasbootFile>
 ```
-Running a container
-```bash
-dasboot start <name/ID>
+### Описание
+<details>
+  <summary>Примеры команды в Docker и Podman</summary>
+Docker:
+``` bash
+ docker build -t <image-name>:<tag> <path-to-Dockerfile>
 ```
-Stopping a container
-```bash
-dasboot stop <name/ID>
+Podman:
+``` bash
+ podman build <path-to-Dockerfile>
 ```
-Showing a list of containers
+</details>
+
+
+
+## Запустить контейнер
 ```bash
-dasboot ps
+dasboot start [OPTIONS] CONTAINER
 ```
-Showing a list of containers (including stopped ones)
+### Описание
+> Описание
+### OPTIONS (Флаги)
+> -n , --name=
+> 
+> Флаг для указания имени
+>
+> -i , --id=
+>
+> Флаг для указания id контейнера
+
+<details>
+  <summary>Примеры команды в Docker и Podman</summary>
+Docker:
+``` bash
+  docker start [OPTIONS] CONTAINER [CONTAINER...]
+```
+Podman:
+``` bash
+  podman start [OPTIONS] CONTAINER
+```
+</details>
+
+
+
+## Остановить работу контейнера
 ```bash
-dasboot ps -a
+dasboot stop [OPTIONS] CONTAINER
 ```
-Getting information about a container
+### Описание
+### OPTIONS (Флаги)
+> -n , --name=
+> 
+> Флаг для указания имени
+>
+> -i , --id=
+>
+> Флаг для указания id контейнера
+
+<details>
+  <summary>Примеры команды в Docker и Podman</summary>
+Docker:
+``` bash
+  docker stop [OPTIONS] CONTAINER
+```
+Podman:
+``` bash
+  podman stop [OPTIONS] CONTAINER
+```
+</details>
+
+
+
+
+## Показать список контейнеров
 ```bash
-dasboot info <name/ID>
+dasboot ps [OPTIONS]
 ```
-Removing a container
+### Описание
+### OPTIONS (Флаги)
+> -a 
+>
+> Вывод списка всех контейнеров, включая остановленные
+<details>
+  <summary>Примеры команды в Docker и Podman</summary>
+Docker:
+``` bash
+  docker ps [OPTIONS]
+```
+Podman:
+``` bash
+  podman ps [OPTIONS]
+```
+</details>
+
+
+## Показать информацию о контейнере
 ```bash
-dasboot rm <name/ID>
+dasboot info [OPTIONS] CONTAINER
 ```
-Accessing a container
+### Описание
+### OPTIONS (Флаги)
+> -n , --name=
+> 
+> Флаг для указания имени
+>
+> -i , --id=
+>
+> Флаг для указания id контейнера
+
+<details>
+  <summary>Примеры команды в Docker и Podman</summary>
+Docker:
+``` bash
+  docker info [OPTIONS]
+```
+Podman:
+``` bash
+  podman info [OPTIONS]
+```
+</details>
+
+
+
+
+## Удалить контейнер
 ```bash
-dasboot exec <name/ID>
+dasboot rm [OPTIONS]
 ```
+### Описание
+### OPTIONS (Флаги)
+> -n , --name=
+> 
+> Флаг для указания имени
+>
+> -i , --id=
+>
+> Флаг для указания id контейнера
+
+<details>
+  <summary>Примеры команды в Docker и Podman</summary>
+Docker:
+``` bash
+  docker rm [OPTIONS] CONTAINER
+```
+Podman:
+``` bash
+  podman rm [OPTIONS] CONTAINER
+```
+</details>
+
+
+
+
+## Войти в контейнер
+```bash
+dasboot exec [OPTIONS] CONTAINER
+```
+### Описание
+### OPTIONS (Флаги)
+> -n , --name=
+> 
+> Флаг для указания имени
+>
+> -i , --id=
+>
+> Флаг для указания id контейнера
+
+<details>
+  <summary>Примеры команды в Docker и Podman</summary>
+Docker:
+``` bash
+  docker exec [OPTIONS] CONTAINER COMMAND [ARG...]
+```
+Podman:
+``` bash
+  podman exec [OPTIONS] CONTAINER [COMMAND [ARG...]]
+```
+</details>
+
+
+
