@@ -7,14 +7,17 @@
 ```
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
-``` bash
+```bash
  docker --version 
 ```
+
 Podman:
-``` bash
+```bash
  podman --version 
 ```
+
 </details>
 
 
@@ -24,10 +27,12 @@ Podman:
 ```
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
 ``` bash
  docker --help 
 ```
+
 Podman:
 ``` bash
  podman --help
@@ -41,14 +46,17 @@ dasboot <command> --help
 ```
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
 ``` bash
  docker <command> --help
 ```
+
 Podman:
 ``` bash
  podman <command> --help
 ```
+
 </details>
 
 
@@ -60,16 +68,20 @@ Podman:
 dasboot run
 ```
 ### Описание
+> Создаёт и запускает контейнер из стандартного образа
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
 ``` bash
  docker run [OPTIONS] <image-name>
 ```
+
 Podman:
 ``` bash
  podman run [OPTIONS] <image_name>
 ```
+
 </details>
 
 
@@ -79,16 +91,20 @@ Podman:
 dasboot build <name_image> <path-to-DasbootFile>
 ```
 ### Описание
+> Создаёт контейнер из описания файла DasbootFile. <name_image> - указание имени образа.
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
 ``` bash
  docker build -t <image-name>:<tag> <path-to-Dockerfile>
 ```
+
 Podman:
 ``` bash
  podman build <path-to-Dockerfile>
 ```
+
 </details>
 
 
@@ -98,7 +114,7 @@ Podman:
 dasboot start [OPTIONS] CONTAINER
 ```
 ### Описание
-> Описание
+> Запускает контейнер по имени или по id в зависимости от указанных options.
 ### OPTIONS (Флаги)
 > -n , --name=
 > 
@@ -110,14 +126,17 @@ dasboot start [OPTIONS] CONTAINER
 
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
 ``` bash
   docker start [OPTIONS] CONTAINER [CONTAINER...]
 ```
+
 Podman:
 ``` bash
   podman start [OPTIONS] CONTAINER
 ```
+
 </details>
 
 
@@ -127,6 +146,7 @@ Podman:
 dasboot stop [OPTIONS] CONTAINER
 ```
 ### Описание
+> Останавливает работу контейнера. Можно указать как имя контейнера, так и его id (см. options).
 ### OPTIONS (Флаги)
 > -n , --name=
 > 
@@ -138,14 +158,17 @@ dasboot stop [OPTIONS] CONTAINER
 
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
 ``` bash
   docker stop [OPTIONS] CONTAINER
 ```
+
 Podman:
 ``` bash
   podman stop [OPTIONS] CONTAINER
 ```
+
 </details>
 
 
@@ -156,20 +179,24 @@ Podman:
 dasboot ps [OPTIONS]
 ```
 ### Описание
+> Выводит список контейнеров.
 ### OPTIONS (Флаги)
 > -a 
 >
 > Вывод списка всех контейнеров, включая остановленные
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
 ``` bash
   docker ps [OPTIONS]
 ```
+
 Podman:
 ``` bash
   podman ps [OPTIONS]
 ```
+
 </details>
 
 
@@ -178,6 +205,7 @@ Podman:
 dasboot info [OPTIONS] CONTAINER
 ```
 ### Описание
+> Отображает информацию относящуюся к текущему состоянию контейнера.
 ### OPTIONS (Флаги)
 > -n , --name=
 > 
@@ -189,14 +217,17 @@ dasboot info [OPTIONS] CONTAINER
 
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
 ``` bash
   docker info [OPTIONS]
 ```
+
 Podman:
 ``` bash
   podman info [OPTIONS]
 ```
+
 </details>
 
 
@@ -207,6 +238,7 @@ Podman:
 dasboot rm [OPTIONS]
 ```
 ### Описание
+> Удаляет контейнер по имени или его id, в зависимости от указанных options.
 ### OPTIONS (Флаги)
 > -n , --name=
 > 
@@ -218,14 +250,17 @@ dasboot rm [OPTIONS]
 
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
 ``` bash
   docker rm [OPTIONS] CONTAINER
 ```
+
 Podman:
 ``` bash
   podman rm [OPTIONS] CONTAINER
 ```
+
 </details>
 
 
@@ -247,15 +282,15 @@ dasboot exec [OPTIONS] CONTAINER
 
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
+
 Docker:
 ``` bash
   docker exec [OPTIONS] CONTAINER COMMAND [ARG...]
 ```
+
 Podman:
 ``` bash
   podman exec [OPTIONS] CONTAINER [COMMAND [ARG...]]
 ```
+
 </details>
-
-
-
