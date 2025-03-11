@@ -1,10 +1,10 @@
 # Содержание
-[Мини-глоссарий](#title1)
-[Назначение](#title2)
-[Аналоги и аналогии](#title3)
-[CLI и Contoller]
-[Controller и Daemon]
-[TBD]
+1. [Мини-глоссарий](#title1)
+2. [Назначение](#title2)
+3. [Аналоги и аналогии](#title3)
+4. [Диаграмма взаимодействий](#title4)
+5. [CLI и Contoller](#title5)
+6. [Controller и Daemon](#title6)
 
 # <a id="title1">Мини-глоссарий</a>
 * View - внешние интерфейсы доступа к утилите. Как пример: web, SDK, CLI.
@@ -16,5 +16,12 @@ Controller (далее Контроллер) обеспечивает уници
 > Контроллер это как контроллер из MVC, только у нас есть только view (например CLI) и controller.
 >
 > --<cite>Игорь</cite>
-* Docker API
+## Docker API
 Docker API - RESTful API со стороны сервера (Docker Demon'а), принимающая HTTP запросы в качестве команд и отвечающая JSON'ами.
+
+# <a id="title4">Диаграмма взаимодействий</a>
+![d2](https://github.com/user-attachments/assets/b0087f61-439d-4ff0-89ff-732d1358f19d)
+
+# <a id="title5">Views(CLI) и Controller</a>
+
+
