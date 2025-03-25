@@ -21,7 +21,7 @@ Docker API - RESTful API со стороны сервера (Docker Demon'а), �
 
 # <a id="title4">Диаграмма взаимодействий</a>
 ```mermaid
-flowchart TB
+flowchart TB;
 
 title: CLI и Controller {
   near: bottom-center
