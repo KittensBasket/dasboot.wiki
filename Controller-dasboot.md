@@ -20,7 +20,32 @@ Controller (далее Контроллер) обеспечивает уници
 Docker API - RESTful API со стороны сервера (Docker Demon'а), принимающая HTTP запросы в качестве команд и отвечающая JSON'ами.
 
 # <a id="title4">Диаграмма взаимодействий</a>
-![d2](https://github.com/user-attachments/assets/b0087f61-439d-4ff0-89ff-732d1358f19d)
+```mermaid
+title: CLI и Controller {
+  near: bottom-center
+  shape: text
+  style: {
+    font-size: 32
+  }
+}
+
+direction: right
+
+App: {
+  CLI -> Controller: execute()
+  Controller -> CLI: read()
+}
+
+App.Controller -> Daemon.Imp: JSON request {
+  style: {
+    stroke-dash: 3
+  }
+}
+Daemon.Imp -> App.Controller: JSON answer {
+  style: {
+    stroke-dash: 3
+  }
+```
 * CLI и Контроллер - это один процесс. Демон - другой.
 * Коммуникация между CLI и Контроллером происходит в коде - CLI напрямую вызывает методы Контроллера с необходимыми аргументами для общения с Демоном, получает от Контроллера ответы на запросы.
 * Коммуникация между Контроллером и Демоном происходит через механизм сокетов. И запросы со стороны Контроллера, и ответы со стороны Демона представяют из себя JSON, которые и используются для общения.
