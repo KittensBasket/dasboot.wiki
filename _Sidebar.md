@@ -1,7 +1,7 @@
 **Игорь**
 
-* First [hello](https://github.com/KittensBasket/dasboot/wiki)
 * [Hello world](https://github.com/KittensBasket/dasboot/wiki/home-2)
+* [Container]()
 
 **Гриша**
 
