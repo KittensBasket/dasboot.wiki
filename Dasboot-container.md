@@ -118,5 +118,5 @@ Daemon["Демон"] <--> |"Pipes"| proccess_2
 Удаление контейнера физически представляет собой удаление директории name-of-container/.
 
 ```bash
-sudo rm -rf /
+sudo rm -rf / # шутка.
 ```
