@@ -1,4 +1,5 @@
 <h1 style="color: red">Контейнер. Что это?</h1>
+<span style="color:blue">some *This is Blue italic.* text</span>
 <h1 style="color: #7b68ee;">Заголовок с выбранным цветом</h1>
 
 Дать ответ на вопрос, поставленный в заголовке, является целью этого документа.
