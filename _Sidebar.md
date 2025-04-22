@@ -1,5 +1,7 @@
 **Игорь**
 
+* [Глоссарий]()
+* [Подробный обзор системы](https://github.com/KittensBasket/dasboot/wiki/Общая-схема-системы)
 * [Container](https://github.com/KittensBasket/dasboot/wiki/Dasboot-container)
 
 **Гриша**
