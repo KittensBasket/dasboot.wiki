@@ -126,6 +126,8 @@ sudo rm -rf / # шутка.
 Из описания выше можно сделать наглядную схему о том, чем является контейнер.
 
 ```mermaid
+flowchart
+
 subgraph Container
     subgraph Disk
         Meta["Meta data"]
