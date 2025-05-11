@@ -120,3 +120,23 @@ Daemon["Демон"] <--> |"Pipes"| proccess_2
 ```bash
 sudo rm -rf / # шутка.
 ```
+
+## Итоговая схема
+
+Из описания выше можно сделать наглядную схему о том, чем является контейнер.
+
+```mermaid
+subgraph Container
+    subgraph Disk
+        Meta["Meta data"]
+        Data
+        Image
+    end
+
+    subgraph Memory
+        subgraph Namespaces["Namespaces and cgroups"]
+            Process
+        end
+    end
+end
+```
