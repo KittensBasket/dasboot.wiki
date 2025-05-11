@@ -13,4 +13,5 @@
 * [Controller dasboot](https://github.com/KittensBasket/dasboot/wiki/Controller-dasboot)
 
 **Core**
+* [Daemon](https://github.com/KittensBasket/dasboot/wiki/Daemon)
 * [Container](https://github.com/KittensBasket/dasboot/wiki/Dasboot-container)
