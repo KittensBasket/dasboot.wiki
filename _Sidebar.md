@@ -5,9 +5,12 @@
 **Концепции**
 * [Глоссарий]()
 * [Общая схема системы](https://github.com/KittensBasket/dasboot/wiki/Общая-схема-системы)
-**CLI
+
+**CLI**
 * [CLI dasboot](https://github.com/KittensBasket/dasboot/wiki/CLI-dasboot)
-**Controller
+
+**Controller**
 * [Controller dasboot](https://github.com/KittensBasket/dasboot/wiki/Controller-dasboot)
-**Core
+
+**Core**
 * [Container](https://github.com/KittensBasket/dasboot/wiki/Dasboot-container)
