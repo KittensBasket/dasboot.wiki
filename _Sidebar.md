@@ -4,7 +4,7 @@
 
 **Концепции**
 * [Глоссарий]()
-* [Общая схема системы](https://github.com/KittensBasket/dasboot/wiki/Общая-логическая-схема-системы)
+* [Логическая схема системы](https://github.com/KittensBasket/dasboot/wiki/Общая-логическая-схема-системы)
 
 **CLI**
 * [CLI dasboot](https://github.com/KittensBasket/dasboot/wiki/CLI-dasboot)
