@@ -91,8 +91,8 @@ proccess_2["Процесс"]
 end
 
 
-Daemon["Демон"] <--> |"Pipes"| proccess_1
-Daemon["Демон"] <--> |"Pipes"| proccess_2
+Daemon["Демон"] <--> |"Unix sockets"| proccess_1
+Daemon["Демон"] <--> |"Unix sockets"| proccess_2
 ```
 
 А еще перед непосредственном запуска контейнера необходимо будет в образ физически добавлять динамические зависимости.
