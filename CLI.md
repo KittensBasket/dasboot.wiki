@@ -46,6 +46,7 @@ Podman:
 <br>
 
 ## <a id="title12">Информация о Dasboot</a>
+(**_Пока не реализовано_**)
 ```bash
 dasboot info
 ```
@@ -151,7 +152,7 @@ Podman:
 
 ## <a id="title22">Создать контейнер по DasbootFile</a>
 ```bash
-dasboot build [OPTIONS] <path-to-DasbootFile>
+dasboot build [OPTIONS]
 ```
 ### Описание
 > Создаёт контейнер из DasbootFile.
@@ -162,6 +163,10 @@ dasboot build [OPTIONS] <path-to-DasbootFile>
 > -n , --name=
 >
 > Флаг для указания имени контейнера
+>
+> -f, --file=
+>
+> Флаг для указания пути до контейнера
 <details>
   <summary>Примеры команды в Docker и Podman</summary>
 
@@ -184,7 +189,7 @@ Podman:
 
 ## <a id="title23">Запустить контейнер</a>
 ```bash
-dasboot start [OPTIONS] CONTAINER [CONTAINER...]
+dasboot start [OPTIONS]
 ```
 ### Описание
 > Запускает контейнер по имени или по id в зависимости от указанных options.
@@ -216,7 +221,7 @@ Podman:
 
 ## <a id="title24">Остановить работу контейнера</a>
 ```bash
-dasboot stop [OPTIONS] CONTAINER [CONTAINER...]
+dasboot stop [OPTIONS]
 ```
 ### Описание
 > Останавливает работу контейнера. Можно указать как имя контейнера, так и его id (см. options).
@@ -253,7 +258,7 @@ dasboot ps [OPTIONS]
 ### Описание
 > Выводит список контейнеров.
 ### OPTIONS (Флаги)
-> -a 
+> -a, --all=
 >
 > Вывод списка всех контейнеров, включая остановленные.
 <details>
@@ -275,7 +280,7 @@ Podman:
 
 ## <a id="title26">Удалить контейнер</a>
 ```bash
-dasboot rm [OPTIONS] CONTAINER [CONTAINER...]
+dasboot rm [OPTIONS]
 ```
 ### Описание
 > Удаляет контейнер по имени или его id, в зависимости от указанных options.
@@ -307,7 +312,7 @@ Podman:
 
 ## <a id="title27">Выполнение команды в запущенном контейнере</a>
 ```bash
-dasboot exec [OPTIONS] CONTAINER COMMAND [ARG...]
+dasboot exec [OPTIONS]
 ```
 ### Описание
 > Выполнить команду или несколько команд в уже запущенном контейнере.
@@ -320,7 +325,7 @@ dasboot exec [OPTIONS] CONTAINER COMMAND [ARG...]
 >
 > Флаг для указания id контейнера/контейнеров
 >
-> -d
+> -d , --detach=
 > 
 > Запуск команды в фоновом режиме
 <details>
@@ -341,8 +346,9 @@ Podman:
 <br>
 
 ## <a id="title28">Подключение терминала к работающему контейнеру</a>
+(**_Пока не реализовано_**)
 ```bash
-dasboot attach [OPTIONS] CONTAINER
+dasboot attach [OPTIONS]
 ```
 ### Описание
 > Подключить терминал к работающему контейнеру по его ID или имени для интерактивного управления и просмотра его вывода.
@@ -355,7 +361,7 @@ dasboot attach [OPTIONS] CONTAINER
 >
 > Флаг для указания id контейнера/контейнеров
 >
-> --no-stdin
+> --no-stdin=
 > 
 > Не подключать стандартный ввод
 <details>
