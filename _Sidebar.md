@@ -7,7 +7,7 @@
 * [Логическая схема системы](https://github.com/KittensBasket/dasboot/wiki/Логическая-схема-системы)
 
 **CLI**
-* [CLI](https://github.com/KittensBasket/dasboot/wiki/CLI-dasboot)
+* [CLI](https://github.com/KittensBasket/dasboot/wiki/CLI)
 
 **Controller**
 * [Controller](https://github.com/KittensBasket/dasboot/wiki/Controller-dasboot)
