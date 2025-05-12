@@ -3,7 +3,7 @@
 * [Как начать?]()
 
 **Концепции**
-* [Глоссарий]()
+* [Глоссарий](https://github.com/KittensBasket/dasboot/wiki/Glossary)
 * [Логическая схема системы](https://github.com/KittensBasket/dasboot/wiki/Логическая-схема-системы)
 
 **CLI**
