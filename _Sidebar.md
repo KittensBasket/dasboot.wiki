@@ -1,6 +1,6 @@
 **Начало работы**
 
-* [Как начать?]()
+* [Как начать?](https://github.com/KittensBasket/dasboot/wiki)
 
 **Концепции**
 * [Глоссарий](https://github.com/KittensBasket/dasboot/wiki/Глоссарий)
