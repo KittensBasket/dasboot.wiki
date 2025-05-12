@@ -10,7 +10,7 @@
 * [CLI](https://github.com/KittensBasket/dasboot/wiki/CLI)
 
 **Controller**
-* [Controller](https://github.com/KittensBasket/dasboot/wiki/Controller-dasboot)
+* [Controller](https://github.com/KittensBasket/dasboot/wiki/Controller)
 
 **Core**
 * [Daemon](https://github.com/KittensBasket/dasboot/wiki/Daemon)
