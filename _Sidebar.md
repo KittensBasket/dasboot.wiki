@@ -8,7 +8,7 @@
 
 **CLI**
 * [CLI](https://github.com/KittensBasket/dasboot/wiki/CLI)
-* [Команды CLI](https://github.com/KittensBasket/dasboot/wiki/CLI)
+* [Команды CLI](https://github.com/KittensBasket/dasboot/wiki/Команды-CLI)
 
 **Controller**
 * [Controller](https://github.com/KittensBasket/dasboot/wiki/Controller)
