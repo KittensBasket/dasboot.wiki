@@ -1,7 +1,7 @@
 **Начало работы**
 
 * [Как начать?](https://github.com/KittensBasket/dasboot/wiki)
-* [Структура проекта и его сборка](https://github.com/KittensBasket/dasboot/wiki/Структура-проекта-и-его-сборка)
+* [Сборка проекта](https://github.com/KittensBasket/dasboot/wiki/Сборка-проекта)
 
 **Концепции**
 * [Глоссарий](https://github.com/KittensBasket/dasboot/wiki/Глоссарий)
