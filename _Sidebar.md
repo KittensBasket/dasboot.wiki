@@ -13,7 +13,7 @@
 **Controller**
 * [Controller](https://github.com/KittensBasket/dasboot/wiki/Controller)
 
-**Controller**
+**Crutches**
 * [Crutches](https://github.com/KittensBasket/dasboot/wiki/Crutches)
 
 **Core**
