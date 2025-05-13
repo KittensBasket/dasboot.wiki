@@ -13,6 +13,9 @@
 **Controller**
 * [Controller](https://github.com/KittensBasket/dasboot/wiki/Controller)
 
+**Controller**
+* [Crutches](https://github.com/KittensBasket/dasboot/wiki/Crutches)
+
 **Core**
 * [Daemon](https://github.com/KittensBasket/dasboot/wiki/Daemon)
 * [Coordinator](https://github.com/KittensBasket/dasboot/wiki/Coordinator)
