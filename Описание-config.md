@@ -27,6 +27,7 @@
   "env_APP_ENV": "production",
   "env_DB_HOST": "localhost"
 }
+```
 
 ## Описание полей
 
