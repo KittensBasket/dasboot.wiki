@@ -24,3 +24,4 @@
 
 **RFC**
 * [Список RFC](https://github.com/KittensBasket/dasboot/wiki/Список-RFC)
+* [Описание config](https://github.com/KittensBasket/dasboot/wiki/Описание-config)
