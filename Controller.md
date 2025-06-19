@@ -13,38 +13,16 @@ Controller (далее Контроллер) обеспечивает уници
 ```mermaid
 flowchart
 
-subgraph FrontEnd ["Front-end"]
-    UI
-    CLI
-    SDK
+subgraph FrontEnd["Front-ends"]
+    A
+    D
+    E
 end
 
-User
-Controller
-
-style UI stroke-dasharray: 5 5
-style SDK stroke-dasharray: 5 5
-
-User -..-> UI
-User -..-> SDK
-User ---> CLI
-
-SDK -..-> Controller
-CLI ---> Controller
-UI -..-> Controller
-
-subgraph Core ["Core"]
-    Coordinator
-    Daemon
-    Container_1
-    Container_2
-end
-
-Controller <---> |"Linux-sockets"| Daemon
-
-Daemon <---> Coordinator
-Coordinator <---> |"Linux-sockets"| Container_1
-Coordinator <---> |"Lunux-sockets"| Container_2
+A[CLI] -->|calls in code| B[Controller]
+D[SDK] -..->|network| B[Controller]
+E[UI] -..->|network| B[Controller]
+B -->|protobuf| C[Daemon]
 ```
 
 * Коммуникация между CLI и Контроллером происходит в коде - CLI напрямую вызывает методы Контроллера с необходимыми аргументами для общения с Демоном.
